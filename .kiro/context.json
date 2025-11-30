@@ -1,0 +1,18 @@
+{
+  "projectName": "QR-Genie",
+  "description": "A React-based QR Code Generator and Scanner with glassmorphism UI.",
+  "objectives": [
+    "Generate QR from text or URL",
+    "Scan QR using device camera",
+    "Allow PNG download",
+    "Provide clean UI using React + TailwindCSS"
+  ],
+  "techStack": [
+    "React",
+    "Vite",
+    "TailwindCSS",
+    "qrcode",
+    "html5-qrcode"
+  ],
+  "author": "Abhishek Maurya"
+}

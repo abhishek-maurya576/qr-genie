@@ -1,0 +1,6 @@
+Generate a React QR code generator using qrcode library with PNG download support.
+Create a React QR scanner using html5-qrcode with camera start/stop.
+Build modern glassmorphism UI using TailwindCSS.
+Fix scanning state issue when switching tabs.
+Optimize QR generation speed.
+Write README for React-based QR tool.

@@ -1,0 +1,12 @@
+{
+  "kiroVersion": "1.0",
+  "generatedFiles": [
+    "src/App.jsx",
+    "src/components/Generator.jsx",
+    "src/components/Scanner.jsx",
+    "src/index.css",
+    "README.md",
+    "package.json"
+  ],
+  "timestamp": "2025-11-29"
+}
